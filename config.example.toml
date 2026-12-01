@@ -1,0 +1,21 @@
+[acme]
+email = "<YOUR_EMAIL>"
+environment = "production"
+
+[certificate]
+domains = ["*.<YOUR_DOMAIN>"]
+key_type = "ecdsa"
+output_dir = "data\\certificates\\<YOUR_DOMAIN>"
+
+[dns]
+provider = "cloudflare"
+api_token = "<YOUR_CLOUDFLARE_API_TOKEN>"
+propagation_timeout = 120
+propagation_interval = 5
+resolvers = ["1.1.1.1", "8.8.8.8"]
+
+[renew]
+days_before_expiry = 30
+
+[deploy]
+command = ""
