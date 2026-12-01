@@ -20,3 +20,4 @@ dist/
 *.log
 # 本地真实配置不入库
 config.toml
+.mimosa/
